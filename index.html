@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sela — Menemukan Jeda, Merawat Keseimbangan.">
+  <title>Sela — Menemukan Jeda</title>
+  <link rel="stylesheet" href="css/style.css/style.css">
+</head>
+<body>
+  <main>
+
+    <!-- HALAMAN PEMBUKA -->
+    <section id="opening" class="screen active">
+      <div class="opening-content">
+        <p class="eyebrow">A LITTLE SPACE FOR YOURSELF</p>
+
+        <div class="window-container" aria-hidden="true">
+          <div class="window-frame">
+            <div class="window-glass">
+              <div class="window-sky"></div>
+              <div class="window-hill hill-one"></div>
+              <div class="window-hill hill-two"></div>
+              <div class="window-panel left-panel"></div>
+              <div class="window-panel right-panel"></div>
+            </div>
+          </div>
+        </div>
+
+        <h1 class="opening-title">sela<span>.</span></h1>
+        <p class="opening-description">Menemukan Jeda, Merawat Keseimbangan</p>
+
+        <button class="primary-button" id="open-window" type="button">
+          Buka Jendela <span>↗</span>
+        </button>
+      </div>
+
+      <div class="opening-note">take a breath, take your time</div>
+    </section>
+
+
+    <!-- BERANDA -->
+    <section id="home" class="screen">
+      <nav class="navbar">
+        <a href="#" class="brand" data-go="home">sela.</a>
+
+        <div class="nav-actions">
+          <button class="nav-link" data-go="about" type="button">
+            Tentang Sela
+          </button>
+
+          <button class="nav-link" id="restart-home" type="button">
+            ← Kembali ke Awal
+          </button>
+        </div>
+      </nav>
+
+      <div class="home-content page-wrap">
+        <p class="eyebrow">WELCOME TO YOUR LITTLE SPACE</p>
+
+        <h1>Halo, apa kabarmu <em>hari ini?</em></h1>
+
+        <p class="lead">
+          Di tengah banyak hal yang berjalan, tidak ada salahnya berhenti sebentar.
+          Sela hadir sebagai ruang kecil untuk mengenali apa yang sedang kamu
+          rasakan dan memberi waktu bagi diri sendiri.
+        </p>
+
+        <div class="home-art" aria-hidden="true">
+          <span class="sun-shape"></span>
+          <span class="leaf leaf-a"></span>
+          <span class="leaf leaf-b"></span>
+          <span class="art-caption">a moment to pause</span>
+        </div>
+
+        <button class="primary-button" data-go="conditions" type="button">
+          Mulai jeda <span>↗</span>
+        </button>
+      </div>
+
+      <footer class="site-footer">
+        sela. <span>— ruang kecil untuk kembali mengenali diri</span>
+      </footer>
+    </section>
+
+
+    <!-- TENTANG SELA DAN GAMBUH -->
+    <section id="about" class="screen">
+      <nav class="navbar">
+        <a href="#" class="brand" data-go="home">sela.</a>
+
+        <button class="nav-link" data-go="home" type="button">
+          ← Beranda
+        </button>
+      </nav>
+
+      <div class="page-wrap about-content">
+        <p class="eyebrow">A LITTLE STORY BEHIND SELA</p>
+
+        <h1>Tentang <em>Sela</em></h1>
+
+        <div class="about-card">
+          <span class="card-kicker">OUR STORY</span>
+          <h2>Ruang untuk berhenti sejenak.</h2>
+
+          <p>
+            Sela berangkat dari gagasan sederhana: setiap orang membutuhkan
+            ruang untuk mengenali dirinya sendiri. Bukan untuk menghindari
+            hal-hal yang sedang dihadapi, melainkan untuk mengambil jeda,
+            memahami perasaan, dan melanjutkan langkah dengan lebih sadar.
+          </p>
+        </div>
+
+        <div class="about-card value-card">
+          <span class="card-kicker">OUR VALUE</span>
+          <h2>Berakar pada nilai <em>Gambuh.</em></h2>
+
+          <p>
+            Gambuh menjadi pengingat bahwa keseimbangan tumbuh melalui
+            kesadaran, kepedulian, dan hubungan yang selaras. Nilai-nilai ini
+            menjadi dasar Sela dalam menghadirkan ruang refleksi yang
+            sederhana, hangat, dan bermakna.
+          </p>
+
+          <div class="value-chips">
+            <span>Kesadaran</span>
+            <span>Kepedulian</span>
+            <span>Keseimbangan</span>
+            <span>Keselarasan</span>
+          </div>
+        </div>
+
+        <button class="secondary-button" data-go="home" type="button">
+          Kembali ke Beranda
+        </button>
+      </div>
+
+      <footer class="site-footer">
+        sela. <span>— menemukan jeda, merawat keseimbangan</span>
+      </footer>
+    </section>
+
+
+    <!-- PILIH KONDISI -->
+    <section id="conditions" class="screen">
+      <nav class="navbar">
+        <a href="#" class="brand" data-go="home">sela.</a>
+
+        <button class="nav-link" data-back type="button">
+          ← Kembali
+        </button>
+      </nav>
+
+      <div class="page-wrap flow-content">
+        <p class="eyebrow">01 — CHECK IN WITH YOURSELF</p>
+
+        <h1>Apa yang sedang kamu <em>rasakan?</em></h1>
+
+        <p class="lead">
+          Pilih hingga tiga kondisi yang paling menggambarkan keadaanmu
+          saat ini. Tidak ada jawaban benar atau salah.
+        </p>
+
+        <div id="condition-list" class="condition-grid"></div>
+
+        <p id="selection-info" class="selection-info">
+          0 dari 3 kondisi dipilih
+        </p>
+
+        <button class="primary-button" id="to-story" type="button" disabled>
+          Lanjutkan <span>↗</span>
+        </button>
+      </div>
+    </section>
+
+
+    <!-- CERITA -->
+    <section id="story" class="screen">
+      <nav class="navbar">
+        <a href="#" class="brand" data-go="home">sela.</a>
+
+        <button class="nav-link" data-back type="button">
+          ← Kembali
+        </button>
+      </nav>
+
+      <div class="page-wrap flow-content story-content">
+        <p class="eyebrow">02 — GIVE YOUR THOUGHTS A SPACE</p>
+
+        <h1>Ingin cerita <em>sedikit?</em></h1>
+
+        <p class="lead">
+          Kalau berkenan, tuliskan hal yang sedang memenuhi pikiranmu.
+          Kamu tidak harus merangkainya dengan sempurna. Kamu juga boleh
+          melewati bagian ini.
+        </p>
+
+        <label class="input-label" for="story-input">
+          Ceritamu hari ini
+        </label>
+
+        <textarea
+          id="story-input"
+          rows="7"
+          maxlength="1200"
+          placeholder="Hari ini aku sedang merasa..."
+        ></textarea>
+
+        <p class="privacy-note">
+          Cerita ini hanya digunakan untuk menghasilkan refleksi di halaman
+          ini dan tidak disimpan oleh Sela.
+        </p>
+
+        <div class="button-group">
+          <button class="secondary-button" id="skip-story" type="button">
+            Lewati
+          </button>
+
+          <button class="primary-button" id="submit-story" type="button">
+            Lihat refleksi <span>↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- AFIRMASI -->
+    <section id="affirmation" class="screen">
+      <nav class="navbar">
+        <a href="#" class="brand" data-go="home">sela.</a>
+
+        <button class="nav-link" data-go="home" type="button">
+          Beranda
+        </button>
+      </nav>
+
+      <div class="page-wrap result-content">
+        <p class="eyebrow">03 — A NOTE FOR YOU</p>
+
+        <div class="result-flower" aria-hidden="true">✳</div>
+
+        <h1>Satu hal untuk <em>diingat.</em></h1>
+
+        <blockquote id="affirmation-text"></blockquote>
+
+        <p id="affirmation-source" class="affirmation-source"></p>
+
+        <p class="result-note">
+          Ambil waktu yang kamu butuhkan. Kamu boleh kembali ke sini kapan saja.
+        </p>
+
+        <div class="button-group result-buttons">
+          <button class="secondary-button" id="restart-result" type="button">
+            Kembali ke Awal
+          </button>
+
+          <button class="primary-button" data-go="home" type="button">
+            Beranda
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js/script.js"></script>
+</body>
+</html>
